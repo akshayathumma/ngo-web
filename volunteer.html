@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NGO</title>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat&family=Open+Sans&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="volunteer.html">Volunteer Form</a>
+    <a href="aboutus.html">About Us</a>
+  </nav>
+
+  <section>
+    <h3>Volunteer Signup Form</h3>
+    <form action="submitVolunteerForm" method="post">
+  <label>Name:</label><br>
+  <input type="text" name="name" required><br><br>
+  
+  <label>Email:</label><br>
+  <input type="email" name="email" required><br><br>
+  
+  <label>Phone:</label><br>
+  <input type="tel" name="phone"><br><br>
+
+  <label>City/Location:</label><br>
+  <input type="text" name="city" required><br><br>
+
+  <label>Preferred Role:</label><br>
+  <select name="role">
+    <option>Teaching Volunteer</option>
+    <option>Medical Volunteer</option>
+    <option>Community Volunteer</option>
+    <option>Creative Volunteer</option>
+  </select><br><br>
+
+  <label>Availability (days/times):</label><br>
+  <input type="text" name="availability" placeholder="e.g., Weekends, Evenings"><br><br>
+
+  <label>Why do you want to volunteer?</label><br>
+  <textarea name="reason" rows="5" cols="40" placeholder="Tell us why you're interested..."></textarea><br><br>
+
+  <label>
+    <input type="checkbox" required>
+    I understand that this is a volunteer (unpaid) position.
+  </label><br><br>
+
+  <button type="submit">Submit</button>
+</form>
+
+  </section>
+
+  <footer>
+  <p>Hope for Humanity NGO</p>
+  <p>&copy; 2025 Hope for Humanity. All rights reserved.</p>
+</footer>
+
+<script>
+  document.querySelector("form").addEventListener("submit", function (e) {
+    e.preventDefault(); 
+    alert("Thank you! Your form has been submitted.");
+    this.reset(); 
+  });
+</script>
+
+</body>
+</html>
